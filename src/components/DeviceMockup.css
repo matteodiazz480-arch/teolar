@@ -1,0 +1,742 @@
+.device-stage {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0.75rem 0.5rem 0.75rem;
+  min-height: 320px;
+}
+
+/* Realistic MacBook-style Laptop */
+.laptop {
+  width: min(520px, 85%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.laptop__lid {
+  position: relative;
+  width: 100%;
+  background-color: #0d0d0d;
+  border: 2px solid #3a3a37;
+  border-bottom: none;
+  border-radius: 14px 14px 0 0;
+  padding: 8px 8px 6px;
+  box-shadow: 0 26px 52px rgba(0, 0, 0, 0.5);
+}
+
+.laptop__camera-notch {
+  position: absolute;
+  top: 2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 56px;
+  height: 11px;
+  background-color: #0d0d0d;
+  border-radius: 0 0 6px 6px;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.laptop__camera-lens {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: #262930;
+}
+
+.laptop__screen {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background-color: #141413;
+  border-radius: 6px 6px 2px 2px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.laptop__base {
+  width: 112%;
+  height: 13px;
+  background: linear-gradient(180deg, #9a9a95 0%, #5c5c58 65%, #3b3b38 100%);
+  border-radius: 0 0 12px 12px;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+}
+
+.laptop__lip {
+  width: 72px;
+  height: 5px;
+  background-color: #464642;
+  border-radius: 0 0 5px 5px;
+}
+
+/* Browser chrome inside laptop */
+.browser-chrome {
+  background-color: #e4e3df;
+  color: #222220;
+  padding: 0.32rem 0.55rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.browser-chrome__tabs {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.mock-dots {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.mock-dots i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: block;
+}
+
+.mock-dots i:nth-child(1) {
+  background-color: #ff5f57;
+}
+.mock-dots i:nth-child(2) {
+  background-color: #febc2e;
+}
+.mock-dots i:nth-child(3) {
+  background-color: #28c840;
+}
+
+.browser-tab {
+  font-size: 0.54rem;
+  font-weight: 600;
+  background-color: #ffffff;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+}
+
+.browser-chrome__bar {
+  flex: 1;
+  min-width: 0;
+  max-width: 210px;
+  background-color: #ffffff;
+  border-radius: 4px;
+  padding: 0.14rem 0.45rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.54rem;
+  color: #555552;
+  overflow: hidden;
+}
+
+.browser-chrome__bar span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.laptop__viewport {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+/* Landing screen inside laptop */
+.mock-landing {
+  flex: 1;
+  padding: 0.75rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #111111;
+}
+
+.mock-landing__nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mock-logo-bar {
+  width: 44px;
+  height: 8px;
+  background-color: var(--bg-white);
+}
+
+.mock-nav-links {
+  display: flex;
+  gap: 6px;
+}
+
+.mock-nav-links i {
+  width: 18px;
+  height: 4px;
+  background-color: rgba(255, 255, 255, 0.28);
+  display: block;
+}
+
+.mock-landing__hero {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.mock-pill {
+  font-size: 0.52rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--accent-terracotta);
+}
+
+.mock-h1 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 0.95;
+  color: var(--bg-white);
+}
+
+.mock-p {
+  width: 78%;
+  height: 5px;
+  background-color: rgba(255, 255, 255, 0.22);
+}
+
+.mock-p--short {
+  width: 52%;
+}
+
+.mock-btn-row {
+  display: flex;
+  gap: 0.45rem;
+  margin-top: 0.25rem;
+}
+
+.mock-btn {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.5rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: var(--bg-white);
+}
+
+.mock-btn--accent {
+  background-color: var(--accent-terracotta);
+  border-color: var(--accent-terracotta);
+}
+
+.mock-landing__cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.45rem;
+}
+
+.mock-mini-card {
+  height: 36px;
+  background-color: #1b1b19;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* CRM screen inside laptop */
+.mock-crm {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 84px 1fr;
+  background-color: #111111;
+}
+
+.mock-crm__sidebar {
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 0.65rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.mock-side-item {
+  font-size: 0.56rem;
+  color: var(--ink-light-muted);
+  padding: 0.25rem 0.35rem;
+}
+
+.mock-side-item--active {
+  background-color: rgba(181, 74, 42, 0.2);
+  color: var(--bg-white);
+  border-left: 2px solid var(--accent-terracotta);
+}
+
+.mock-crm__board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.45rem;
+  padding: 0.6rem;
+}
+
+.mock-col {
+  background-color: #181817;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 0.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.mock-col__head {
+  font-size: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-light-muted);
+}
+
+.mock-col__head--accent {
+  color: var(--accent-terracotta);
+}
+
+.mock-lead-card {
+  background-color: #111111;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.mock-lead-card strong {
+  font-size: 0.54rem;
+  color: var(--bg-white);
+}
+
+.mock-lead-card span {
+  font-size: 0.48rem;
+  color: var(--ink-light-muted);
+}
+
+/* System screen inside laptop */
+.mock-sys {
+  flex: 1;
+  padding: 0.65rem 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  background-color: #111111;
+}
+
+.mock-sys__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--bg-white);
+}
+
+.mock-status-dot {
+  color: #74c69d;
+}
+
+.mock-sys__kpis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.45rem;
+}
+
+.mock-kpi {
+  background-color: #181817;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.4rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.mock-kpi span {
+  font-size: 0.46rem;
+  letter-spacing: 0.1em;
+  color: var(--ink-light-muted);
+}
+
+.mock-kpi strong {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--bg-white);
+  line-height: 1;
+}
+
+.mock-sys__table {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.mock-table-row {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr 1fr;
+  padding: 0.3rem 0.45rem;
+  font-size: 0.52rem;
+  color: var(--ink-light-muted);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.mock-table-row--head {
+  border-top: none;
+  background-color: #181817;
+  font-weight: 600;
+  color: var(--bg-white);
+}
+
+.mock-badge {
+  color: var(--accent-terracotta);
+  font-weight: 600;
+}
+
+/* Crisp light product app (Gym & Agenda) */
+.mock-light-app {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  background-color: #f3f2ee;
+  color: #111111;
+}
+
+.mock-light-app__side {
+  background-color: #0e0e0e;
+  color: #ffffff;
+  padding: 0.6rem 0.45rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+
+.mock-app-brand {
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.3rem;
+}
+
+.mock-side-link {
+  font-size: 0.5rem;
+  color: #a6a5a0;
+  padding: 0.2rem 0.32rem;
+}
+
+.mock-side-link--active {
+  background-color: #ffffff;
+  color: #111111;
+  font-weight: 700;
+}
+
+.mock-light-app__main {
+  padding: 0.55rem 0.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.mock-light-app__title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #111111;
+}
+
+.mock-light-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.4rem;
+}
+
+.mock-light-kpi {
+  background-color: #ffffff;
+  border: 1px solid #111111;
+  padding: 0.35rem 0.45rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.mock-light-kpi span {
+  font-size: 0.42rem;
+  letter-spacing: 0.08em;
+  color: #595956;
+}
+
+.mock-light-kpi strong {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  color: #111111;
+  line-height: 1.05;
+}
+
+.mock-light-kpi strong.is-ok {
+  color: #1a7f45;
+}
+
+.mock-light-table {
+  background-color: #ffffff;
+  border: 1px solid #111111;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.mock-lt-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.28rem 0.45rem;
+  font-size: 0.48rem;
+  font-weight: 700;
+  border-bottom: 1px solid rgba(17, 17, 17, 0.14);
+}
+
+.mock-live-pill {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 0.1rem 0.35rem;
+  font-size: 0.4rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.mock-lt-row {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr 0.7fr;
+  align-items: center;
+  padding: 0.26rem 0.45rem;
+  font-size: 0.48rem;
+  border-top: 1px solid rgba(17, 17, 17, 0.08);
+}
+
+.tag-in {
+  color: var(--accent-terracotta);
+  font-weight: 700;
+}
+
+.tag-ok {
+  color: #1a7f45;
+  font-weight: 700;
+}
+
+.tag-warn {
+  color: #c92a2a;
+  font-weight: 700;
+}
+
+/* Realistic iPhone-style Smartphone */
+.phone {
+  position: relative;
+  width: 136px;
+  aspect-ratio: 9 / 19;
+  margin-left: -14px;
+  margin-bottom: -6px;
+  z-index: 5;
+  border-radius: 24px;
+  padding: 3px;
+  background: linear-gradient(145deg, #52524e 0%, #262624 50%, #444440 100%);
+  box-shadow: -12px 20px 40px rgba(0, 0, 0, 0.6);
+  display: flex;
+}
+
+.phone__btn {
+  position: absolute;
+  width: 2px;
+  background-color: #555550;
+  border-radius: 2px;
+}
+
+.phone__btn--vol1 {
+  left: -2px;
+  top: 42px;
+  height: 16px;
+}
+
+.phone__btn--vol2 {
+  left: -2px;
+  top: 64px;
+  height: 16px;
+}
+
+.phone__btn--pwr {
+  right: -2px;
+  top: 52px;
+  height: 24px;
+}
+
+.phone__bezel {
+  flex: 1;
+  background-color: #0b0b0b;
+  border-radius: 21px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+.phone__island {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 38px;
+  height: 10px;
+  background-color: #000000;
+  border-radius: 999px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 4px;
+}
+
+.phone__lens {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: #1c2436;
+}
+
+.phone__screen {
+  flex: 1;
+  background-color: #121211;
+  border-radius: 16px;
+  padding: 0.45rem 0.5rem 0.35rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.phone__statusbar {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.4rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 0.4rem;
+  padding-inline: 2px;
+  white-space: nowrap;
+}
+
+.phone-ui {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.38rem;
+}
+
+.phone-ui__tag {
+  font-size: 0.48rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--accent-terracotta);
+}
+
+.phone-ui__title {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 0.95;
+  color: var(--bg-white);
+}
+
+.phone-ui__line {
+  width: 90%;
+  height: 4px;
+  background-color: rgba(255, 255, 255, 0.22);
+}
+
+.phone-ui__line--short {
+  width: 60%;
+}
+
+.phone-ui__card {
+  background-color: #1b1b19;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 0.36rem 0.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.phone-ui__card strong {
+  font-size: 0.52rem;
+  color: var(--bg-white);
+}
+
+.phone-ui__card span {
+  font-size: 0.45rem;
+  color: var(--ink-light-muted);
+}
+
+.phone-ui__cta {
+  margin-top: auto;
+  background-color: var(--accent-terracotta);
+  color: var(--bg-white);
+  text-align: center;
+  padding: 0.32rem 0.25rem;
+  font-size: 0.43rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.phone__homebar {
+  width: 36px;
+  height: 3px;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.32);
+  margin: 0.35rem auto 0;
+}
+
+@media (max-width: 640px) {
+  .device-stage {
+    min-height: 190px;
+    padding: 0.25rem 0 0.5rem;
+  }
+
+  .laptop {
+    width: 100%;
+    max-width: 340px;
+    min-width: 0;
+  }
+
+  .laptop__base {
+    width: 106%;
+  }
+
+  .browser-chrome__tabs {
+    display: none;
+  }
+
+  .phone {
+    display: none;
+  }
+
+  .mock-crm,
+  .mock-light-app {
+    grid-template-columns: 1fr;
+  }
+
+  .mock-crm__sidebar,
+  .mock-light-app__side {
+    display: none;
+  }
+}

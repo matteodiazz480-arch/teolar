@@ -1,0 +1,81 @@
+.footer {
+  background-color: #0a0a0a;
+  color: var(--ink-light-muted);
+  border-top: 1px solid var(--border-dark);
+  padding-block: 3rem 2.25rem;
+}
+
+.footer__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+.footer__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.footer__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  color: var(--ink-light);
+}
+
+.footer__name {
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.footer__tagline {
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  color: var(--ink-light-muted);
+}
+
+.footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  font-size: 0.8125rem;
+}
+
+.footer__nav a {
+  transition: color 0.2s ease;
+}
+
+.footer__nav a:hover {
+  color: var(--ink-light);
+}
+
+.footer__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-dark);
+  font-size: 0.78rem;
+}
+
+.footer__legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.footer__legal button {
+  font-size: 0.78rem;
+  color: var(--ink-light-muted);
+  transition: color 0.2s ease;
+}
+
+.footer__legal button:hover {
+  color: var(--ink-light);
+}

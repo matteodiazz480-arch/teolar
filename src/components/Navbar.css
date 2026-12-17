@@ -1,0 +1,224 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  background-color: transparent;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  transition: background-color 0.35s ease, border-color 0.35s ease, backdrop-filter 0.35s ease;
+}
+
+.navbar--scrolled {
+  background-color: rgba(17, 17, 17, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom-color: var(--border-dark);
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.navbar__brand {
+  display: inline-flex;
+  align-items: center;
+  color: var(--bg-white);
+  flex-shrink: 0;
+}
+
+.navbar__logo {
+  height: 48px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.navbar__nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.navbar__list {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  list-style: none;
+}
+
+.navbar__link {
+  position: relative;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.88);
+  padding-block: 0.25rem;
+  transition: color 0.2s ease;
+}
+
+.navbar__link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background-color: var(--bg-white);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s var(--ease-editorial);
+}
+
+.navbar__link:hover {
+  color: var(--bg-white);
+}
+
+.navbar__link:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.navbar__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.58rem 1.15rem;
+  border-radius: 0;
+  background-color: var(--accent-terracotta);
+  color: var(--bg-white);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.navbar__cta:hover {
+  background-color: var(--accent-terracotta-hover);
+}
+
+.navbar__toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  width: 40px;
+  height: 40px;
+  z-index: 120;
+}
+
+.navbar__toggle-line {
+  width: 24px;
+  height: 1.5px;
+  background-color: var(--bg-white);
+  transition: transform 0.3s var(--ease-editorial), opacity 0.2s ease;
+}
+
+.navbar__toggle.is-open .navbar__toggle-line:first-child {
+  transform: translateY(3.75px) rotate(45deg);
+}
+
+.navbar__toggle.is-open .navbar__toggle-line:last-child {
+  transform: translateY(-3.75px) rotate(-45deg);
+}
+
+/* Mobile drawer */
+.mobile-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 99;
+  background-color: #111111;
+  color: var(--ink-light);
+  display: flex;
+  align-items: center;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.3s var(--ease-editorial), visibility 0.3s ease;
+}
+
+.mobile-drawer.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.mobile-drawer__inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 70svh;
+  padding-top: 4rem;
+}
+
+.mobile-drawer__eyebrow {
+  color: var(--ink-light-muted);
+}
+
+.mobile-drawer__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-block: 2rem;
+}
+
+.mobile-drawer__link {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 10vw, 3.75rem);
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+  color: var(--ink-light);
+  transition: color 0.2s ease;
+}
+
+.mobile-drawer__link:hover {
+  color: var(--accent-terracotta);
+}
+
+.mobile-drawer__footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-dark);
+}
+
+.mobile-drawer__cta {
+  width: 100%;
+}
+
+.mobile-drawer__meta {
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  color: var(--ink-light-muted);
+}
+
+@media (max-width: 860px) {
+  .navbar {
+    height: 68px;
+  }
+
+  .navbar__logo {
+    height: 38px;
+  }
+
+  .navbar__nav {
+    display: none;
+  }
+
+  .navbar__toggle {
+    display: flex;
+  }
+}

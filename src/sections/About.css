@@ -1,0 +1,214 @@
+.about {
+  background-color: var(--bg-stone);
+  color: var(--ink-dark);
+  padding-top: clamp(5rem, 10vw, 8.5rem);
+}
+
+.about__top {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: start;
+  padding-bottom: clamp(3rem, 6vw, 4.5rem);
+}
+
+.about__title {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  color: var(--ink-dark);
+}
+
+.about__manifesto {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-top: 0.5rem;
+}
+
+.about__quote {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+  font-weight: 600;
+  line-height: 1.08;
+  text-transform: uppercase;
+  color: var(--ink-dark);
+  padding-left: 1.25rem;
+  border-left: 3px solid var(--accent-terracotta);
+}
+
+.about__body {
+  font-size: 1.025rem;
+  color: var(--ink-muted);
+  line-height: 1.65;
+  max-width: 54ch;
+}
+
+/* Deep Mineral Slate Blue diagonal band (zero orange) */
+.products-band {
+  position: relative;
+  background-color: #1f3e5a;
+  color: var(--bg-white);
+  padding-top: clamp(5rem, 9vw, 7.5rem);
+  padding-bottom: clamp(4.5rem, 8vw, 7rem);
+  clip-path: polygon(0 44px, 100% 0, 100% 100%, 0 100%);
+}
+
+.products-band__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.products-band__title {
+  font-size: clamp(2.15rem, 4.2vw, 3.6rem);
+  color: var(--bg-white);
+}
+
+.products-band__sub {
+  font-size: 0.975rem;
+  color: rgba(255, 255, 255, 0.78);
+  max-width: 44ch;
+}
+
+.products-band__list {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(3.5rem, 7vw, 6rem);
+}
+
+.product-stage {
+  display: grid;
+  grid-template-columns: 1.15fr 0.9fr;
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+  align-items: center;
+}
+
+.product-stage--reverse .product-stage__visual {
+  order: 2;
+}
+
+.product-stage__visual {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.product-stage__info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.product-stage__name {
+  font-size: clamp(2.25rem, 4.2vw, 3.75rem);
+  line-height: 0.92;
+  color: var(--bg-white);
+}
+
+.product-stage__slash {
+  color: #111111;
+}
+
+.product-stage__desc {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.86);
+  line-height: 1.6;
+  max-width: 48ch;
+}
+
+.product-stage__strips {
+  list-style: none;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-block: 0.5rem 0.75rem;
+}
+
+.product-strip {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.72rem 1rem;
+  background-color: rgba(10, 18, 28, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  color: var(--bg-white);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.product-strip svg {
+  color: #7eb3e6;
+  flex-shrink: 0;
+}
+
+.product-stage__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.product-btn-dark {
+  background-color: #111111;
+  color: #ffffff;
+  border: 1px solid #111111;
+}
+
+.product-btn-dark:hover {
+  background-color: #264b6e;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.product-btn-outline {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.product-btn-outline:hover {
+  background-color: #ffffff;
+  color: #111111;
+  border-color: #ffffff;
+}
+
+@media (max-width: 960px) {
+  .about__top {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .product-stage {
+    grid-template-columns: 1fr;
+  }
+
+  .product-stage--reverse .product-stage__visual {
+    order: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .about {
+    padding-top: 3.75rem;
+  }
+
+  .products-band {
+    clip-path: polygon(0 24px, 100% 0, 100% 100%, 0 100%);
+    padding-top: 4rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .product-stage__actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .product-stage__actions .btn {
+    width: 100%;
+  }
+}

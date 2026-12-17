@@ -1,0 +1,121 @@
+.hero {
+  position: relative;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+  background-color: var(--bg-dark);
+  color: var(--bg-white);
+}
+
+.hero__shadow {
+  width: 100%;
+  height: 100%;
+}
+
+.hero__inner {
+  position: relative;
+  z-index: 10;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: calc(80px + clamp(2rem, 8vh, 6rem));
+  padding-bottom: clamp(1.75rem, 4vh, 3rem);
+}
+
+.hero__headline-block {
+  text-align: center;
+  margin-block: auto;
+  animation: heroEnter 0.9s var(--ease-editorial) both;
+}
+
+.hero__title {
+  font-size: clamp(4.5rem, 14vw, 12.5rem);
+  line-height: 0.84;
+  letter-spacing: -0.02em;
+  color: var(--bg-white);
+}
+
+.hero__statement {
+  font-size: clamp(1.3rem, 2.75vw, 2.4rem);
+  line-height: 1;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.9);
+  margin-top: 0.6rem;
+}
+
+.hero__bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  animation: heroEnter 0.9s var(--ease-editorial) 0.16s both;
+}
+
+.hero__lead {
+  max-width: 52ch;
+  font-size: clamp(0.95rem, 1.25vw, 1.1rem);
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+  background-color: rgba(17, 17, 17, 0.55);
+  padding: 0.9rem 1.15rem;
+  border-left: 2px solid var(--accent-terracotta);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  flex-shrink: 0;
+}
+
+@keyframes heroEnter {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__headline-block,
+  .hero__bottom {
+    animation: none;
+  }
+}
+
+@media (max-width: 960px) {
+  .hero__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero__inner {
+    padding-top: calc(68px + 2rem);
+    padding-bottom: 1.75rem;
+  }
+
+  .hero__title {
+    font-size: clamp(4.25rem, 22vw, 6rem);
+  }
+
+  .hero__statement {
+    font-size: clamp(1.1rem, 4.5vw, 1.5rem);
+  }
+
+  .hero__actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+}
